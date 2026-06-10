@@ -10,8 +10,6 @@
 
 This project models the hourly demand of the Seoul public bike-sharing system and turns the model into two business-facing answers: a **demand forecast with calibrated uncertainty** (how many rentals to expect) and a **cost-aware early-warning classifier** (when to pre-position extra bikes). It combines classical statistical rigour (assumption checks, model selection, influence diagnostics, joint inference) with a decision-theoretic layer that quantifies the **value created in euros**.
 
-**Keywords:** `data science` · `regression analysis` · `demand forecasting` · `logistic regression` · `ROC` · `AUC` · `cross-validation` · `prediction intervals` · `model selection (AIC/BIC)` · `Box-Cox` · `cost-sensitive classification` · `R` · `time-aware validation`
-
 ---
 
 ## 🎯 Results at a glance — value created
